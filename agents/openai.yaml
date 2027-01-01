@@ -1,0 +1,7 @@
+interface:
+  display_name: "SCI 论文三轮审稿"
+  short_description: "以审稿人身份评估创新性、证据与期刊适配性，生成分级报告和修改清单"
+  default_prompt: "请用 $sci-peer-review 作为审稿人审阅我提供的论文，完成三轮评估并给出一份分级审稿报告和优先修改清单。"
+
+policy:
+  allow_implicit_invocation: true
